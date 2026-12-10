@@ -18,11 +18,10 @@ _The notebook contains the detailed script used to analyse G beta-gamma complexe
 _The notebook contains the detailed script used to analyse AMPK complexes in a pseudobulk dataset derived from HPA scRNA-seq data, the Cancer Cell Line Encyclopedia (CCLE) and the HPA Cancer RNA-seq dataset._
 
 **4. PIKACHU_AMPK_complexes_Proteomics.ipynb**
-_The notebook contains the detailed script used to analyse AMPK complexes in the CCLE proteomics dataset. 
-_
+_The notebook contains the detailed script used to analyse AMPK complexes in the CCLE proteomics dataset._
+
 **5. PIKACHU_AMPK_HPA_proteomicslogFC.ipynb**
-_The notebook contains the detailed script used to analyse AMPK complexes in the HPA cancer proteomics fold-change dataset.
-_ 
+_The notebook contains the detailed script used to analyse AMPK complexes in the HPA cancer proteomics fold-change dataset._
+
 **6. PIKACHU_AMPK_proteomics.vs.transcriptomics.ipynb**
-_The correlation between CCLE transcriptomics and proteomics analysis
-_
+_The correlation between CCLE transcriptomics and proteomics analysis_
